@@ -10,7 +10,6 @@ menuIcon.addEventListener('click', () => {
     menuIcon.classList.toggle('bx-x');
     navbar.classList.toggle('active');
 });
-
 // Close menu when a navigation link is clicked
 
 navLinks.forEach(link => {
