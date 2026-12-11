@@ -20,7 +20,6 @@ navLinks.forEach(link => {
     });
 });
 
-
 // =============================
 // STICKY HEADER
 // ACTIVE NAVIGATION
